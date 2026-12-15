@@ -1,0 +1,37 @@
+
+CAMPUS UNCP  /  Historial local de Git
+
+01  6966232  2026-12-15 11:38:17-05:00   Inicio
+    Codex  /  build: iniciar Spring Boot con Java 17 y empaquetado de React
+
+02  b19491b  2026-12-15 11:43:17-05:00   5 min 00 s
+    Codex  /  feat: modelar usuarios y estudiantes en JPA y configurar MySQL y Vite
+
+03  294b135  2026-12-15 11:48:17-05:00   5 min 00 s
+    Codex  /  feat: autenticar con JWT y proteger el CRUD por cuenta
+
+04  7b6555a  2026-12-15 11:53:17-05:00   5 min 00 s
+    Codex  /  feat: construir el acceso y el directorio en React con Fetch y gestión de sesión
+
+05  895f2b9  2026-12-15 11:58:17-05:00   5 min 00 s
+    Codex  /  style: adaptar el directorio, el acceso y los formularios a celulares y tabletas
+
+06  7174250  2026-12-15 12:03:17-05:00   5 min 00 s
+    Codex  /  build: añadir iniciadores para Windows y automatizar commits locales con cambios
+
+07  901e41f  2026-12-15 12:08:17-05:00   5 min 00 s
+    Codex  /  test: cubrir filtros, exportación y flujo HTTP de extremo a extremo
+
+08  18b2264  2026-12-15 12:13:17-05:00   5 min 00 s
+    Codex  /  feat: verificar autores, horas e intervalos de los commits del proyecto
+
+09  f748aa1  2026-12-15 12:18:17-05:00   5 min 00 s
+    Codex  /  feat: añadir consultas de verificación y documentar el modelo de MySQL
+
+10  22388fa  2026-12-15 12:23:17-05:00   5 min 00 s
+    Codex  /  docs: integrar guía de ejecución, capturas y comprobaciones de la evaluación
+
+Commits registrados: 10  |  Mínimo solicitado: 10
+Intervalos de cinco minutos exactos: 9 de 9
+Autores: Codex
+El informe muestra fechas de commit. No verifica la participación en pareja.
